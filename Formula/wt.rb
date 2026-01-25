@@ -5,20 +5,20 @@
 class Wt < Formula
   desc "Worktree helper for Git."
   homepage "https://github.com/hiroki23/wt"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_darwin_amd64.tar.gz"
-      sha256 "32fa443f61a298889604ea4df295eb0ad025230ce5417502de380f808c1116bc"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.3/wt_0.1.3_darwin_amd64.tar.gz"
+      sha256 "502eac40ad9566ed48d9a2032ebb18706f5e87c363445e3b1cd6055524c52d71"
 
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_darwin_arm64.tar.gz"
-      sha256 "9abd247f09754c1807fc4212bf70d16ea0d3746f99be0d57374da62c08043033"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.3/wt_0.1.3_darwin_arm64.tar.gz"
+      sha256 "b03c99eb379e152220241fa06d81af785f64685c192715ab9d58fc1c959e1894"
 
       def install
         bin.install "wt"
@@ -28,15 +28,15 @@ class Wt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_linux_amd64.tar.gz"
-      sha256 "ad4aad824350386298ead8ba4fbc8cbe1942d54300363cb0ae450992b61c8166"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.3/wt_0.1.3_linux_amd64.tar.gz"
+      sha256 "12853813976c4fecb5d59513b52e2c31e3a7c12d5ea0a82153315a77c9bf1ae3"
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_linux_arm64.tar.gz"
-      sha256 "b0ceeb00e63622681db70f026abd03f9117eeefca67d10aea8adbad641f4f048"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.3/wt_0.1.3_linux_arm64.tar.gz"
+      sha256 "88ce59e83c7675eeae48054fef162e65355f1718c21721da8d48a5bae59b5681"
       def install
         bin.install "wt"
       end
