@@ -5,20 +5,20 @@
 class Wt < Formula
   desc "Worktree helper for Git."
   homepage "https://github.com/hiroki23/wt"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.1/wt_0.1.1_darwin_amd64.tar.gz"
-      sha256 "7dfe3a125ef1ff026aa2f4e8397061a7e0e579d4d3242f99adcdfd409d2d865e"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_darwin_amd64.tar.gz"
+      sha256 "32fa443f61a298889604ea4df295eb0ad025230ce5417502de380f808c1116bc"
 
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.1/wt_0.1.1_darwin_arm64.tar.gz"
-      sha256 "14a39b47cabc9133717db4c9ddcee58503014df854490bf40b3bd10f11e5e5ef"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_darwin_arm64.tar.gz"
+      sha256 "9abd247f09754c1807fc4212bf70d16ea0d3746f99be0d57374da62c08043033"
 
       def install
         bin.install "wt"
@@ -28,15 +28,15 @@ class Wt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.1/wt_0.1.1_linux_amd64.tar.gz"
-      sha256 "e27961a942a61b6b1002f094940518d92b132078336a16652a7780203e0c6e0c"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_linux_amd64.tar.gz"
+      sha256 "ad4aad824350386298ead8ba4fbc8cbe1942d54300363cb0ae450992b61c8166"
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.1/wt_0.1.1_linux_arm64.tar.gz"
-      sha256 "789911ac0c7831e6d8914c094c813ce8542033138a2d58a7618724033410a9e3"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.2/wt_0.1.2_linux_arm64.tar.gz"
+      sha256 "b0ceeb00e63622681db70f026abd03f9117eeefca67d10aea8adbad641f4f048"
       def install
         bin.install "wt"
       end
@@ -45,10 +45,16 @@ class Wt < Formula
 
   def caveats
     <<~EOS
-      To enable shell integration for zsh:
+      To enable shell integration:
+        # zsh
         grep -q 'wt hook zsh' ~/.zshrc || echo 'eval "$(wt hook zsh)"' >> ~/.zshrc
+        # bash
+        grep -q 'wt hook bash' ~/.bashrc || echo 'eval "$(wt hook bash)"' >> ~/.bashrc
+        # fish
+        mkdir -p ~/.config/fish
+        grep -q 'wt hook fish' ~/.config/fish/config.fish || echo 'wt hook fish | source' >> ~/.config/fish/config.fish
 
-      Optional prompt:
+      Optional prompt (zsh only):
         grep -q 'wt hook zsh --prompt' ~/.zshrc || echo 'eval "$(wt hook zsh --prompt)"' >> ~/.zshrc
 
       Restart your shell or run:
