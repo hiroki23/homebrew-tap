@@ -5,20 +5,20 @@
 class Wt < Formula
   desc "Worktree helper for Git."
   homepage "https://github.com/hiroki23/wt"
-  version "0.1.9"
+  version "0.1.10"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.9/wt_0.1.9_darwin_amd64.tar.gz"
-      sha256 "f033077105ae58d174b3f14accace059ff8ceda70384abb5953bea9a578c969d"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_darwin_amd64.tar.gz"
+      sha256 "ae569ff340d6cebee75cbfcf0bd287adfc2ac61efa8c00e7d7c7d4cb4da25464"
 
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.9/wt_0.1.9_darwin_arm64.tar.gz"
-      sha256 "ec25e15ae6dbd90414a9e4c46c57b5a9e0ac164e5ff8aa4c79f03d116cc37186"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_darwin_arm64.tar.gz"
+      sha256 "960d425fc53d984db7c40e7ff58e983d338d0ecd078141d71aaee7e44c13a035"
 
       def install
         bin.install "wt"
@@ -28,15 +28,15 @@ class Wt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.9/wt_0.1.9_linux_amd64.tar.gz"
-      sha256 "f098013a11a8697407e5d29973443fb8a64131a1dedf63cd666e8d08020c1c9c"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_linux_amd64.tar.gz"
+      sha256 "2d099604893d5311c2aee27e683cb2c489dcb728754c9c3e22676641adefcb8e"
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.9/wt_0.1.9_linux_arm64.tar.gz"
-      sha256 "5de985f907024d8c6850497d24feeece1b4283a02b4ff08b0b21d85bb498e6ff"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_linux_arm64.tar.gz"
+      sha256 "3b18f2ea8c5b562fb51691d719ef69b0430f1a0cab9694a5ab53e69f8aab1ccd"
       def install
         bin.install "wt"
       end
