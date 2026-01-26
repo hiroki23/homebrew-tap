@@ -5,20 +5,20 @@
 class Wt < Formula
   desc "Worktree helper for Git."
   homepage "https://github.com/hiroki23/wt"
-  version "0.1.10"
+  version "0.1.11"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_darwin_amd64.tar.gz"
-      sha256 "ae569ff340d6cebee75cbfcf0bd287adfc2ac61efa8c00e7d7c7d4cb4da25464"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.11/wt_0.1.11_darwin_amd64.tar.gz"
+      sha256 "21a6509d3cd8b679d7863681ac1545c583ea7c0b9c1fc9b88f9a282b00442b50"
 
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_darwin_arm64.tar.gz"
-      sha256 "960d425fc53d984db7c40e7ff58e983d338d0ecd078141d71aaee7e44c13a035"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.11/wt_0.1.11_darwin_arm64.tar.gz"
+      sha256 "0c0d4982338cb13aef61f0f4631dd7c6c07583206d0162b3f8861c8034dc418e"
 
       def install
         bin.install "wt"
@@ -28,15 +28,15 @@ class Wt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_linux_amd64.tar.gz"
-      sha256 "2d099604893d5311c2aee27e683cb2c489dcb728754c9c3e22676641adefcb8e"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.11/wt_0.1.11_linux_amd64.tar.gz"
+      sha256 "482ab574689b4124ef0d29f0898a6773a34442d9e42bdb332656262e47e58d3d"
       def install
         bin.install "wt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hiroki23/wt/releases/download/v0.1.10/wt_0.1.10_linux_arm64.tar.gz"
-      sha256 "3b18f2ea8c5b562fb51691d719ef69b0430f1a0cab9694a5ab53e69f8aab1ccd"
+      url "https://github.com/hiroki23/wt/releases/download/v0.1.11/wt_0.1.11_linux_arm64.tar.gz"
+      sha256 "69580f497780d60f83d878efc91b9789939b08f07bcd1ef8fc916179bc5eca8a"
       def install
         bin.install "wt"
       end
