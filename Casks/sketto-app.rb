@@ -1,6 +1,6 @@
 cask "sketto-app" do
-  version "0.1.3"
-  sha256 "358232884c98a44e2f407354e5f8639e4b9a6da3fb940d8484c612674381fb74"
+  version "0.1.4"
+  sha256 "5c1281690bdd126c3b9c61bf62d1a571c3920b488b7b5156c4fe8b25f74b29f7"
 
   url "https://github.com/hiroki23/Sketto/releases/download/v#{version}/Sketto-#{version}-arm64.dmg"
   name "Sketto"
