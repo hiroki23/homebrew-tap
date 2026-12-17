@@ -1,8 +1,8 @@
 class Sketto < Formula
   desc "Capture and annotate screenshots, images and PDFs on macOS"
   homepage "https://github.com/hiroki23/Sketto"
-  url "https://github.com/hiroki23/Sketto/releases/download/v0.1.3/Sketto-0.1.3.tar.gz"
-  sha256 "efb128a5081d4a0ae729eff7202b726132ba03d1aec748d28f787fdea49c8d1b"
+  url "https://github.com/hiroki23/Sketto/releases/download/v0.1.4/Sketto-0.1.4.tar.gz"
+  sha256 "af48c65d93ca622a2367c47358fd266689911da343f914e11b5a52d5c3683769"
   license "MIT"
 
   depends_on arch: :arm64
