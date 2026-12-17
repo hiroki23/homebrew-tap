@@ -28,9 +28,9 @@ class Sketto < Formula
   def caveats
     <<~EOS
       Run sketto to launch the editor or sketto <file> to open an image or PDF.
-      To also launch Sketto from Finder, create a link once:
-        mkdir -p ~/Applications
-        ln -s "#{opt_libexec}/Sketto.app" ~/Applications/Sketto.app
+      For a Finder shortcut, run this once if /Applications/Sketto.app is unused:
+        ln -s "#{opt_libexec}/Sketto.app" /Applications/Sketto.app
+      The link follows formula upgrades. Remove it when uninstalling the formula.
     EOS
   end
 
