@@ -1,8 +1,8 @@
 class Sketto < Formula
   desc "Capture and annotate screenshots, images and PDFs on macOS"
   homepage "https://github.com/hiroki23/Sketto"
-  url "https://github.com/hiroki23/Sketto/releases/download/v0.1.1/Sketto-0.1.1.tar.gz"
-  sha256 "be2555037118ef3b34e15e1e0e151c320f70775aea69ae6fc79f76c706e08125"
+  url "https://github.com/hiroki23/Sketto/releases/download/v0.1.2/Sketto-0.1.2.tar.gz"
+  sha256 "ec6010827d1e139d3ac352a50a9c307c94def4f523884190a6a809fa28e6f69a"
   license "MIT"
 
   depends_on arch: :arm64
@@ -28,9 +28,9 @@ class Sketto < Formula
   def caveats
     <<~EOS
       Run sketto to launch the editor or sketto <file> to open an image or PDF.
-      To also launch Sketto from Finder, create a link once:
-        mkdir -p ~/Applications
-        ln -s "#{opt_libexec}/Sketto.app" ~/Applications/Sketto.app
+      For a Finder shortcut, run this once if /Applications/Sketto.app is unused:
+        ln -s "#{opt_libexec}/Sketto.app" /Applications/Sketto.app
+      The link follows formula upgrades. Remove it when uninstalling the formula.
     EOS
   end
 
